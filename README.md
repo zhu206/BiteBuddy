@@ -9,28 +9,6 @@
 - 📱 **多端适配**：支持电脑和手机访问
 - 🎨 **简洁界面**：清爽的UI设计，操作简单直观
 
-## 🚀 快速开始
-
-### 本地运行
-
-1. 克隆或下载项目到本地
-2. 安装依赖：
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. 启动应用：
-   ```bash
-   streamlit run app.py
-   ```
-4. 在浏览器中打开 `http://localhost:8501`
-
-### 云端部署
-
-1. 将项目上传到GitHub
-2. 访问 [Streamlit Cloud](https://streamlit.io/cloud)
-3. 连接GitHub仓库并一键部署
-4. 获得可分享的访问链接
-
 ## 📁 项目结构
 
 ```
@@ -66,7 +44,3 @@ what_to_eat/
 ## 📝 更新日志
 
 - v1.0.0：基础功能实现，包含推荐系统和转盘游戏
-
----
-
-💡 **提示**：你可以编辑 `recipes.csv` 文件来添加更多菜品数据！
